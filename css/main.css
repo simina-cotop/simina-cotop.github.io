@@ -3,6 +3,15 @@
     --bs-info: #17a2b8;
 }
 
+body {
+    background-color: #e6f2f7;
+}
+
+/* Consistent link styling */
+a {
+    color: #0dcaf0;
+}
+
 a, a:hover, a:focus {
     color: #0dcaf0;
 }
@@ -11,15 +20,130 @@ a:visited {
     color: #17a2b8;
 }
 
-.navbar-light .navbar-nav .nav-link, .btn {
+.navbar-light .navbar-nav .nav-link {
+    color: #17a2b8;  /* Change from #0dcaf0 to match section titles */
+}
+
+.navbar-light .navbar-nav .nav-link:hover {
+    color: #0dcaf0;  /* Reverse it on hover */
+}
+
+.btn {
     color: #0dcaf0;
 }
 
-.navbar-light .navbar-nav .nav-link:hover, .btn {
+.btn:hover {
     color: #17a2b8;
+}
+
+.btn-outline-info:hover,
+.btn-outline-info:focus {
+    background-color: #0dcaf0;
+    border-color: #0dcaf0;
+    color: #000 !important;
+}
+
+.navbar {
+    background-color: white !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
 .list-group-item.active {
     background-color: #17a2b8;
     color: white;
+}
+
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-left: 4px solid #17a2b8;
+}
+
+p {
+    line-height: 1.8;
+}
+
+
+/* Contact Section */
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 6px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.contact-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.contact-icon {
+    font-size: 28px;
+    color: #0dcaf0;
+    min-width: 40px;
+}
+
+.contact-info h5 {
+    margin: 0;
+    color: #17a2b8;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.contact-info a {
+    color: #000;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.contact-info a:hover {
+    color: #0dcaf0;
+}
+
+/* For the main content area */
+/* Remove white background from sidebar */
+.col-lg-3 .sticky-top {
+    background-color: transparent;
+    padding: 0;
+    box-shadow: none;
+    border: none;
+}
+
+.list-group-item {
+    background-color: white;
+    border: 1px solid #e9ecef;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.list-group-item.active {
+    background-color: #17a2b8;
+    color: white;
+    border-color: #17a2b8;
+}
+
+/* Remove the big wrapper from col-lg-9 */
+.col-lg-9 {
+    background-color: transparent;
+    padding: 0;
+    box-shadow: none;
+    border: none;
+}
+
+/* Style each subsection as its own card */
+.content-section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-right: 4px solid #17a2b8;
 }
