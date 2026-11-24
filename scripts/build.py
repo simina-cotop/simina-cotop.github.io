@@ -79,6 +79,7 @@ def create_build_output(html_files: List[Path]) -> None:
         # Ensure the folder exists
         output_html_file.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy(html_file, output_html_file)
+    print("Build done")
 
 
 if __name__ == "__main__":

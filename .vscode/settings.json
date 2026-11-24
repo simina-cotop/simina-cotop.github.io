@@ -3,5 +3,6 @@
         "kuppel",
         "schooltogo",
         "youcodegirls"
-    ]
+    ],
+    "python.terminal.activateEnvironment": false
 }
