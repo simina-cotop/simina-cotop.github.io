@@ -72,8 +72,8 @@ p {
 .contact-card {
     display: flex;
     align-items: center;
-    gap: 20px;
-    padding: 20px;
+    gap: 15px;
+    padding: 12px 15px;
     background-color: #f8f9fa;
     border-radius: 6px;
     transition: transform 0.2s, box-shadow 0.2s;
@@ -85,27 +85,46 @@ p {
 }
 
 .contact-icon {
-    font-size: 28px;
+    font-size: 20px;
     color: #0dcaf0;
-    min-width: 40px;
+    min-width: 30px;
 }
 
 .contact-info h5 {
     margin: 0;
     color: #17a2b8;
     font-weight: 600;
-    font-size: 14px;
+    font-size: 13px;
 }
 
 .contact-info a {
     color: #000;
     text-decoration: none;
     font-weight: 500;
-    font-size: 16px;
+    font-size: 14px;
 }
 
 .contact-info a:hover {
     color: #0dcaf0;
+}
+
+#contact {
+    padding: 20px 30px;
+    margin-bottom: 15px;
+}
+
+#contact > div:first-child {
+    margin-bottom: 12px;
+}
+
+#contact > div:first-child h2 {
+    margin-bottom: 8px;
+}
+
+#contact > div:first-child p {
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 14px;
 }
 
 /* For the main content area */
