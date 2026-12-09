@@ -612,3 +612,28 @@ p {
         96% 100%
     );
 }
+
+.project-highlights li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.project-screenshot {
+    margin: 24px 0;
+}
+
+.project-screenshot img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+}
+
+.project-screenshot figcaption {
+    margin-top: 8px;
+    color: #495057;
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
